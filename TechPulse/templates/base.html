@@ -1,0 +1,28 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>TechPulse | AI & Global News Portal</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-links">
+            <a href="{% url 'tool_list' %}">TechPulse</a>
+            <a href="{% url 'tool_list' %}">AI Tools</a>
+            <a href="{% url 'news_list' %}">Tech News</a>
+            <a href="{% url 'tool_create' %}">+ Add Tool</a>
+            <a href="/admin/">Admin</a>
+            <form action="{% url 'tool_list' %}" method="get" style="display:inline; margin-left:20px;">
+                <input type="text" name="q" placeholder="Search AI tools...">
+                <button type="submit">Search</button>
+            </form>
+        </div>
+    </nav>
+
+    <div class="container">
+        {% block content %}{% endblock %}
+    </div>
+</body>
+</html>

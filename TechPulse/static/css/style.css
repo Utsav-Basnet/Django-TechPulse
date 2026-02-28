@@ -1,0 +1,6 @@
+body { font-family: sans-serif; line-height: 1.6; margin: 0; background: #f4f4f9; }
+.navbar { background: #2c3e50; color: white; padding: 1.2rem; text-align: center; }
+.navbar a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+.navbar input { padding: 5px; border-radius: 4px; border: none; }
+.container { max-width: 800px; margin: 40px auto; padding: 30px; background: white; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+h1 { margin-top: 0; }

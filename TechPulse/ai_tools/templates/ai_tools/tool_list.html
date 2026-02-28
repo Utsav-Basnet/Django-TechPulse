@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+    <h1>AI Tools Portal</h1>
+    <hr>
+    {% for tool in tools %}
+        <div style="border-bottom: 1px solid #ccc; padding: 15px 0;">
+            <h3><a href="{% url 'tool_detail' tool.id %}" style="text-decoration:none; color:blue;">{{ tool.name }}</a></h3>
+            <p>Company: {{ tool.company }} | Category: {{ tool.category }}</p>
+            {% if tool.is_trending %}<span style="color:red;">Trending</span>{% endif %}
+        </div>
+    {% endfor %}
+{% endblock %}

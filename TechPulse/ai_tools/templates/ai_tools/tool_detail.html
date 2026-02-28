@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+
+{% block content %}
+    <h1>{{ object.name }}</h1>
+    <p><strong>Company:</strong> {{ object.company }}</p>
+    <p><strong>Category:</strong> {{ object.category }}</p>
+    
+    <hr>
+    <h3>Related News</h3>
+    {% for news in object.news.all %}
+        <div style="border-left: 3px solid #2c3e50; padding-left: 10px; margin-bottom: 15px;">
+            <strong>{{ news.title }}</strong>
+            <p>{{ news.content }}</p>
+        </div>
+    {% empty %}
+        <p>No news articles associated with this tool.</p>
+    {% endfor %}
+
+    <a href="{% url 'tool_list' %}" class="btn">Back to List</a>
+{% endblock %}
